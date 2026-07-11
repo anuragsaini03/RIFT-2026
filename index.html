@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Instagram 2006 (Beta v1.0.4) - Share Your Photos Online!</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="dialup-overlay">
+    <div class="dialup-box">
+        <h2>Connecting to Instagram 2006...</h2>
+        <img src="https://i.imgur.com/82u9cOm.gif" alt="Connecting Dial-up">
+        <p id="dialup-status">
+            Dialing: 1-800-467-8247...<br>
+            Status: Opening Port...
+        </p>
+        <button class="btn-2006 btn-blue" onclick="skipDialUp()">Skip Connection Sound & Log In</button>
+    </div>
+</div>
+
+<div id="auth-view" class="panel-xp hidden-view">
+    <h3>Sign In to Instagram! (Web 2.0 Edition)</h3>
+    <div class="panel-body auth-body">
+        <center><img src="https://i.imgur.com/P8N9MJA.png" width="80" alt="Logo Logo" style="margin-bottom:10px;"></center>
+        <table style="width:100%;" cellpadding="4">
+            <tr>
+                <td align="right"><b>Username:</b></td>
+                <td><input type="text" id="login-user" value="sk8r_boi2006" class="xp-input"></td>
+            </tr>
+            <tr>
+                <td align="right"><b>Password:</b></td>
+                <td><input type="password" id="login-pass" value="password123" class="xp-input"></td>
+            </tr>
+            <tr>
+                <td></td>
+                <td><input type="checkbox" id="rem-me" checked> <label for="rem-me">Remember Me (Cookies enabled)</label></td>
+            </tr>
+            <tr>
+                <td></td>
+                <td>
+                    <button class="btn-2006 btn-blue" onclick="performFakeLogin()">Log In Safely &rarr;</button>
+                </td>
+            </tr>
+        </table>
+        <hr class="xp-dashed-hr">
+        <div style="text-align:center; font-size:10px;">
+            Not a member yet? <a href="#" onclick="alert('Registration is temporarily closed due to spam bots. Use default credentials!')">Sign up for an Invite Code now!</a>
+        </div>
+    </div>
+</div>
+
+<div id="container-980" class="hidden-view">
+    
+    <header>
+        <div id="logo-area">
+            <h1>Instagram<span>2006 BETA</span></h1>
+        </div>
+        <div class="header-status">
+            Welcome back, <span id="current-user-tag">sk8r_boi2006</span>! | 
+            <span id="system-clock">12:00:00 PM</span>
+        </div>
+    </header>
+
+    <div class="nav-bar">
+        <a href="#" id="nav-home" class="active" onclick="switchView('home')"><img src="https://i.imgur.com/YgZzZ5g.png" alt="" style="vertical-align:middle; width:14px;"> Home Feed</a> | 
+        <a href="#" id="nav-upload" onclick="switchView('upload')">&#128194; Upload Wizard</a> | 
+        <a href="#" id="nav-albums" onclick="switchView('albums')">&#128449; Photo Albums</a> | 
+        <a href="#" id="nav-explore" onclick="switchView('explore')">&#127760; Explore Web Categories</a> | 
+        <a href="#" id="nav-profile" onclick="switchView('profile')">&#128100; MySpace Profile</a> | 
+        <a href="#" style="color:#CC0000; margin-left:auto;" onclick="logout()">[Log Out]</a>
+    </div>
+
+    <div class="marquee-alert">
+        <marquee scrollamount="3">&delta; ALERT: Upload speeds are currently throttled due to high traffic on our T1 servers. Try the new Experimental AI Photo Assistant Beta feature to optimize your 640x480 resolution shots!</marquee>
+    </div>
+
+    <div class="ad-banner-top">
+        <a href="#" onclick="alert('Downloading Ringtone... Check your Motorola RAZR!')">
+            <b style="color:red; font-size:12px;">🔥 HOT! RINGTONES FOR YOUR CELL PHONE! 🔥</b> - Crazy Frog, Linkin Park, Britney Spears. <i>Text "HIT" to 555-0199! Only $4.99/mo.</i>
+        </a>
+    </div>
+
+    <div class="main-wrapper">
+        
+        <aside class="left-sidebar">
+            <div class="panel-xp">
+                <h3>My Snapshot</h3>
+                <div class="panel-body text-center">
+                    <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150&auto=format&fit=crop&q=60" alt="Avatar" class="profile-avatar"><br>
+                    <b style="font-size:13px; color:#990000;">sk8r_boi2006</b><br>
+                    <small><i>"Mood: Rawr XD"</i></small>
+                </div>
+            </div>
+
+            <div class="panel-xp">
+                <h3>Your Statistics</h3>
+                <div class="panel-body">
+                    <b>Total Profile Hits:</b> <span style="color:blue;">14,923</span><br>
+                    <b>Favorites Meter:</b> ⭐ 438<br>
+                    <b>Bandwidth Remaining:</b><br>
+                    <div class="bandwidth-meter-container">
+                        <div class="bandwidth-meter-fill"></div>
+                        <span class="bandwidth-text">6.8 MB / 10 MB Max</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="panel-xp">
+                <h3>My Quick Folders</h3>
+                <div class="panel-body">
+                    &#128194; <a href="#" onclick="switchView('albums')">Summer Vacation '06</a> (12)<br>
+                    &#128194; <a href="#" onclick="switchView('albums')">HighSchool Rockz</a> (8)<br>
+                    &#128194; <a href="#" onclick="switchView('albums')">Webcam Snaps</a> (24)
+                </div>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            
+            <div id="view-home">
+                <div class="feed-header-wrapper">
+                    <h2 class="view-title">Global Photographic Photo-Feed</h2>
+                    <span style="font-size:10px; color:#666;">Showing 1-2 of 10,482 uploads</span>
+                </div>
+                
+                <div class="panel-xp orange-panel">
+                    <h3 class="orange-panel-title">⚡ FEATURED DIAPOSITIVE SLIDESHOW (Auto-Playing)</h3>
+                    <div class="panel-body slideshow-body">
+                        <img id="slideshow-frame" src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=500&auto=format&fit=crop&q=40" alt="Slideshow">
+                        <div style="margin-top:4px;">
+                            <button class="btn-2006" onclick="prevSlide()">&laquo; Prev</button>
+                            <button class="btn-2006" id="slideshow-play-btn" onclick="toggleSlideshow()">Pause</button>
+                            <button class="btn-2006" onclick="nextSlide()">Next &raquo;</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="feed-target-container"></div>
+
+                <div class="pagination-2006">
+                    <a href="#" onclick="alert('You are already on the first page.')">&laquo; First</a>
+                    <a href="#" onclick="alert('Dial up speed limitation: Page 0 is still caching.')">&lsaquo; Back</a>
+                    <span class="current">1</span>
+                    <a href="#" onclick="alert('Upgrade to Premium Broadband to view page 2!')">2</a>
+                    <a href="#" onclick="alert('Upgrade to Premium Broadband to view page 3!')">3</a>
+                    <a href="#" onclick="alert('Upgrade to Premium Broadband to view page 4!')">4</a>
+                    <a href="#" onclick="alert('Load Next Page?')">Next &rsaquo;</a>
+                    <a href="#" onclick="alert('Load End Page?')">Last &raquo;</a>
+                </div>
+            </div>
+
+            <div id="view-upload" class="hidden-view">
+                <h2 class="view-title">📸 Digital Photographic Upload Matrix Wizard</h2>
+                <p>Transfer your digital photography files safely from your memory stick card onto our mainframe storage grids.</p>
+                
+                <div id="wizard-step-1" class="wizard-step">
+                    <h4 class="step-title">Step 1: Locate Target Graphics File File</h4>
+                    <input type="file" id="wizard-file-input" onchange="proceedToStep2()" class="file-input-xp">
+                </div>
+
+                <div id="wizard-step-2" class="wizard-step hidden-view">
+                    <h4 class="step-title">Step 2: Choose Hardware Peripheral & Digital Setup</h4>
+                    <table cellpadding="4" style="width:100%;">
+                        <tr>
+                            <td><b>Camera Peripheral:</b></td>
+                            <td>
+                                <select id="wiz-camera" style="width:100%;">
+                                    <option value="Canon PowerShot A530 (2006)">Canon PowerShot A530 (2006)</option>
+                                    <option value="Nikon Coolpix L3">Nikon Coolpix L3</option>
+                                    <option value="Sony Cyber-shot DSC-W50">Sony Cyber-shot DSC-W50</option>
+                                    <option value="Kodak EasyShare C643">Kodak EasyShare C643</option>
+                                    <option value="Motorola RAZR Integrated VGA Cam">Motorola RAZR Integrated VGA Cam</option>
+                                </select>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td><b>Optimal Aspect Resolution:</b></td>
+                            <td>
+                                <select id="wiz-res" style="width:100%;">
+                                    <option value="640x480 (VGA Web Standard)">640x480 (VGA Web Standard)</option>
+                                    <option value="800x600 (Super VGA optimal)">800x600 (Super VGA optimal)</option>
+                                    <option value="1024x768 (High-Def Monitor resolution)">1024x768 (High-Def Monitor resolution)</option>
+                                </select>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td><b>Caption Logs:</b></td>
+                            <td><textarea id="wiz-caption" style="width:100%; height:50px;" placeholder="Write personal feelings here..."></textarea></td>
+                        </tr>
+                    </table>
+                    
+                    <div class="ai-box-container">
+                        <b style="color:#9900CC;">✨ CYBERNETIC PHOTO ASSISTANT (EXPERIMENTAL BETA AI)</b><br>
+                        <small>Optimize through supercomputer algorithms automatically before encoding vectors!</small><br>
+                        <button class="btn-2006 btn-blue purple-btn" onclick="triggerAIAssistant()">Connect to Remote Intelligent Cluster Server Engine &rarr;</button>
+                        <div id="ai-loading-status"></div>
+                    </div>
+
+                    <div style="margin-top:15px; text-align:right;">
+                        <button class="btn-2006 btn-blue" onclick="startFakeUploadProcessing()">Compress Vectors & Compress Graphic File Now &raquo;</button>
+                    </div>
+                </div>
+
+                <div id="wizard-step-3" class="wizard-step hidden-view">
+                    <h4 id="progress-title">Uploading...</h4>
+                    <div class="progress-bar-xp"><div id="progress-fill" class="progress-fill-xp"></div></div>
+                    <div id="progress-percentage" style="font-weight:bold; text-align:center;">0% Completed</div>
+                </div>
+            </div>
+
+            <div id="view-albums" class="hidden-view">
+                <h2 class="view-title">📂 Categorized User Albums Grid</h2>
+                <p>Click album directories to open compiled compressed folders on system drives.</p>
+                <div class="albums-grid">
+                    <div class="panel-xp">
+                        <h3>📁 Summer Vacation '06</h3>
+                        <div class="panel-body">
+                            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=150&auto=format&fit=crop&q=30" class="album-thumb"><br>
+                            Size: 4.2 MB | 12 Visual Items<br>
+                            <a href="#" onclick="alert('Downloading Summer_Vacation_2006.zip (4.2MB). Speed: 5.2 KB/sec. Estimated Time Remaining: 2 hours 14 mins.')"><b>Download whole Archive (.ZIP)</b></a>
+                        </div>
+                    </div>
+                    <div class="panel-xp">
+                        <h3>📁 HighSchool Rockz</h3>
+                        <div class="panel-body">
+                            <img src="https://images.unsplash.com/photo-1517486808906-6ca8b3f04846?w=150&auto=format&fit=crop&q=30" class="album-thumb"><br>
+                            Size: 2.1 MB | 8 Visual Items<br>
+                            <a href="#" onclick="alert('Downloading HighSchool_Rockz.zip...')"><b>Download whole Archive (.ZIP)</b></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="view-explore" class="hidden-view">
+                <h2 class="view-title">🌐 Web 2.0 Ring Categories Explore</h2>
+                <ul>
+                    <li><a href="#" onclick="alert('Filtering Landscape feeds')">📸 Nature & Scenic Vistas</a></li>
+                    <li><a href="#" onclick="alert('Filtering Auto feeds')">🏎️ Tuner Cars & Neon Racing</a></li>
+                    <li><a href="#" onclick="alert('Filtering Tech feeds')">💻 Desktop Battlestations (XP/Vista)</a></li>
+                    <li><a href="#" onclick="alert('Filtering Pop feeds')">🎸 Emo/Scene Rock Pop Bands</a></li>
+                </ul>
+            </div>
+
+            <div id="view-profile" class="hidden-view">
+                <div class="myspace-profile-banner">
+                    <h2 style="margin:0; font-family:'Trebuchet MS'; color:#002280;">Space Window: sk8r_boi2006</h2>
+                    <p style="margin:2px 0 0 0;"><i>"Welcome to my online journal universe. Don't add me if you hate punk rock music."</i></p>
+                </div>
+
+                <div class="panel-xp">
+                    <h3>About Me & Hardware Specs</h3>
+                    <div class="panel-body">
+                        <b>Favorite Capture Device:</b> Canon PowerShot Digital Elph (3.2 Megapixels)<br>
+                        <b>Computer Processor Unit:</b> Intel Pentium 4 HT @ 3.20GHz<br>
+                        <b>Interests:</b> Skateboarding, My Chemical Romance, Coding HTML tables, Photoshop CS2 filters.
+                    </div>
+                </div>
+
+                <div class="panel-xp">
+                    <h3>Public Web Guestbook Console</h3>
+                    <div class="panel-body">
+                        <textarea id="guestbook-input" style="width:100%; height:40px;" placeholder="Leave your mark or signature HTML codes..."></textarea><br>
+                        <button class="btn-2006" onclick="addGuestbookMsg()" style="margin-top:4px;">Sign Guestbook Ledger</button>
+                        <div id="guestbook-target">
+                            <div><b>System_Admin (7/11/2006):</b> Radical layouts man! Keep up the graphics.</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </main>
+
+        <aside class="right-sidebar">
+            
+            <div class="panel-xp green-panel">
+                <h3 class="green-panel-title">🌐 Live MSN Messenger Buddy Network</h3>
+                <div class="panel-body" style="background:#FFF;">
+                    <div class="msn-contact" onclick="openChatWith('rawr_princess')">
+                        <span class="status-dot online"></span> <b>rawr_princess</b> (Listening to Panic! At The Disco)
+                    </div>
+                    <div class="msn-contact" onclick="openChatWith('neo_matrix99')">
+                        <span class="status-dot away"></span> <b>neo_matrix99</b> [BRB - eating dinner]
+                    </div>
+                    <div class="msn-contact" onclick="alert('User is offline. Leave an offline notification?')">
+                        <span class="status-dot offline"></span> <span style="color:#777;">tom_myspace (Offline)</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="panel-xp">
+                <h3>Trending Keywords</h3>
+                <div class="panel-body">
+                    #MyChemicalRomance<br>
+                    #WindowsVistaBeta<br>
+                    #NintendoWiiLeak<br>
+                    #YouTubeVideos
+                </div>
+            </div>
+
+            <div class="panel-xp text-center">
+                <h3>Audit Security Hit-Counter</h3>
+                <div class="panel-body">
+                    <div class="hit-counter" id="hit-counter-box">0028491</div><br>
+                    <small>Unique Visitors Since June 2006</small>
+                </div>
+            </div>
+
+            <div class="panel-xp text-center" style="background:#FFF;">
+                <h3 style="background:crimson;">⚠️ DEALS EXTRAORDINARY</h3>
+                <div class="panel-body" style="padding:5px;">
+                    <a href="#" onclick="alert('VIRUS ALERT! Just kidding, it\'s an Easter Egg ad.')">
+                        <img src="https://i.imgur.com/G5ZpG3q.gif" alt="Blinking Banner Ad" class="max-width-img">
+                    </a>
+                </div>
+            </div>
+        </aside>
+
+    </div>
+
+    <footer>
+        &copy; Copyright 2004-2006 Instagram Photo Hosting Services Networks, Inc. Distributed under Web 2.0 ShareAlike protocols.<br>
+        Optimized perfectly for <b>Internet Explorer 6.0</b> and <b>Mozilla Firefox 1.5</b> running at 1024x768 display grids. <a href="#">Atom RSS System Feed</a> | <a href="#">FAQ Guidelines</a>
+    </footer>
+
+</div>
+
+<div id="msn-chat-box" class="hidden-view">
+    <div class="msn-header">
+        <span id="msn-title-target">Chat System Console</span>
+        <span style="cursor:pointer;" onclick="closeMsnChat()">&times;</span>
+    </div>
+    <div class="msn-messages" id="msn-msg-body"></div>
+    <div class="msn-input-wrapper">
+        <input type="text" id="msn-input-field" class="xp-input" placeholder="Type text...">
+        <button class="btn-2006" onclick="sendMsnMessage()">Send</button>
+    </div>
+    <div class="msn-footer-actions">
+        <span style="cursor:pointer;" onclick="sendMsnBuzz()">💥 [SEND BUZZ!]</span>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
